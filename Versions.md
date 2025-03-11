@@ -1,4 +1,5 @@
 ## 1.21
 | Minecraft Version | New Sword Blocking Version |
 | :--: | :--: |
-| 25w04a - 25w09b | [v0.3.3](https://github.com/Classic36-Media/New-Sword-Blocking/releases/tag/v0.3.3) |
+| 25w10a - 1.21.5-pre1 | [v1.0.0-pre1](https://github.com/Classic36-Media/New-Sword-Blocking/releases/tag/v1.0.0-pre1) |
+| 25w04a - 25w09b | [v0.3.4](https://github.com/Classic36-Media/New-Sword-Blocking/releases/tag/v0.3.4) |
