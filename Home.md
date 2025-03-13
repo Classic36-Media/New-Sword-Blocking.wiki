@@ -34,3 +34,7 @@ Netherite | 60% | 2
 Here you can find a list of all previous versions of the data pack.
 
 * [Versions](https://github.com/Classic36-Media/New-Sword-Blocking/wiki/Versions)
+
+***
+
+###### Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
