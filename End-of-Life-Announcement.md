@@ -13,3 +13,5 @@ There are two main reasons behind this decision:
   - A simple implementation of sword blocking, with no damage reduction or extra features.
 - [Vanilla Sword Blocking](https://modrinth.com/datapack/vanilla-sword-blocking) by Player005
   - Enables damage-blocking sword mechanics for all swords, regardless of how they were obtained.
+
+Thanks to everyone who checked out this pack — I really appreciate the support!
