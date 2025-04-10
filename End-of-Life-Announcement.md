@@ -1,6 +1,8 @@
 ## New Sword Blocking - End of Life Announcement:
 
-v1.1.0 will be the final update for New Sword Blocking, which will add support for the next version of Minecraft (presumably 1.21.6).
+v1.1.0 will be the final update for New Sword Blocking, which will add support for the next version of Minecraft Java Edition (presumably 1.21.6).
+
+Support will still be available for 30 days following the release of v1.1.0 and patches may be released as necessary.
 
 There are two main reasons behind this decision:
 1. Creating and maintaining data packs takes a lot of time - time I do not have.
@@ -13,5 +15,13 @@ There are two main reasons behind this decision:
   - A simple implementation of sword blocking, with no damage reduction or extra features.
 - [Vanilla Sword Blocking](https://modrinth.com/datapack/vanilla-sword-blocking) by Player005
   - Enables damage-blocking sword mechanics for all swords, regardless of how they were obtained.
+
+**Key Dates:**
+
+*Estimates - check back in a few months for final dates*
+
+- v1.1.0 Release: June 3-17, 2025 alongside the release of Minecraft Java 1.21.6
+- End of Life: June 3-17, 2025
+- End of Support: July 3-17, 2025
 
 Thanks to everyone who checked out this pack — I really appreciate the support!
