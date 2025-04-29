@@ -37,4 +37,4 @@ Here you can find a list of all previous versions of the data pack.
 
 ***
 
-###### Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
+*Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.*
