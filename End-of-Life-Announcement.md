@@ -1,9 +1,9 @@
 v1.1.0 will be the final update for New Sword Blocking, which will add support for the next version of Minecraft Java Edition (presumably 1.21.6).
 
-Support will still be available for 30 days following the release of v1.1.0 and patches may be released as necessary.
+Support will still be available for 1 month following the release of v1.1.0 and patches may be released as necessary.
 
 There are two main reasons behind this decision:
-1. Creating and maintaining data packs takes a lot of time - time I do not have.
+1. Maintaining multiple data packs takes a lot of time - I would rather focus my time and effort on other packs.
 2. There are better alternatives available - some of which I would personally prefer to use:
 
 **Some alternatives I’d recommend:**
