@@ -16,7 +16,7 @@ There are two main reasons behind this decision:
 
 **Key Dates:**
 
-*Estimates - check back in a few months for final dates*
+*Estimates - check back for final dates*
 
 - v1.1.0 Release: June 3-17, 2025 alongside the release of Minecraft Java 1.21.6
 - End of Life: June 3-17, 2025
