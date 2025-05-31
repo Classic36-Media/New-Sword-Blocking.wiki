@@ -1,4 +1,4 @@
-v1.1.0 will be the final update for New Sword Blocking, which will add support for the next version of Minecraft Java Edition (presumably 1.21.6).
+v1.1.0 will be the final update for New Sword Blocking, which will add support for the next version of Minecraft Java Edition, 1.21.6.
 
 Support will still be available for 1 month following the release of v1.1.0 and patches may be released as necessary.
 
