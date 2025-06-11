@@ -18,8 +18,8 @@ There are two main reasons behind this decision:
 
 *Estimates - check back for final dates*
 
-- v1.1.0 Release: June 10-17, 2025 alongside the release of Minecraft Java 1.21.6
-- End of Life: June 10-17, 2025
-- End of Support: July 10-17, 2025
+- v1.1.0 Release: June 17-24, 2025 alongside the release of Minecraft Java 1.21.6
+- End of Life: June 17-24, 2025
+- End of Support: July 17-24, 2025
 
 Thanks to everyone who checked out this pack — I really appreciate the support!
