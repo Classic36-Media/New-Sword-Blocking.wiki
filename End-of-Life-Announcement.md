@@ -19,5 +19,6 @@ There are two main reasons behind this decision:
 - v1.1.0 Release: June 17, 2025 alongside the release of Minecraft Java 1.21.6
 - End of Life: June 17, 2025
 - End of Support: July 17, 2025
+- Modrinth & GitHub repository archival: July 17, 2025
 
-Thanks to everyone who checked out this pack — I really appreciate the support!
+Thanks to everyone who checked out this pack — I really appreciate the support - and apologies for any inconvenience.
