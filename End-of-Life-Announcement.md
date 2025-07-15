@@ -11,7 +11,7 @@ There will be v1.1.2 patch released on the same day as 1.21.8.
 - **v1.1.2 Release**: July 2025, alongside the release of Minecraft Java 1.21.8
 - **End of Support**: July 2025, 7 days after the release of Minecraft Java 1.21.8
 - **Modrinth & GitHub repository archival**: Same as above
-- **SpigotMC Removal**: TBD
+- **SpigotMC removal**: TBD
 
 ***
 
