@@ -2,7 +2,7 @@
 
 Following the release of Minecraft Java 1.21.8 Release Candidate 1 today (July 15), I've made the decision to extend support for New Sword Blocking through to the release of the 1.21.8 update and the seven days after.
 
-There will be v1.1.2 patch released on the same day as 1.21.8.
+The v1.1.2 patch will be released on the same day as 1.21.8.
 
 **New Key Dates:**
 
