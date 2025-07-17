@@ -1,4 +1,4 @@
-## Update - July 15, 2025
+## Update (July 15, 2025)
 
 Following the release of Minecraft Java 1.21.8 Release Candidate 1 today (July 15), I've made the decision to extend support for New Sword Blocking through to the release of the 1.21.8 update and the seven days after.
 
@@ -14,7 +14,7 @@ The v1.1.2 patch will be released on the same day as 1.21.8.
 
 ***
 
-## Original Post:
+## Original Post (April 10, 2025)
 
 v1.1.0 will be the final update for New Sword Blocking, which will add support for the next version of Minecraft Java Edition, 1.21.6.
 
