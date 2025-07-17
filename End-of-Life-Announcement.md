@@ -39,4 +39,4 @@ There are two main reasons behind this decision:
 - **End of Support**: July 17, 2025
 - **Modrinth page & GitHub repository archival**: July 17, 2025
 
-Thanks to everyone who checked out this pack — I really appreciate the support - and apologies for any inconvenience.
+Thanks to everyone who checked out this pack - I really appreciate the support - and apologies for any inconvenience.
